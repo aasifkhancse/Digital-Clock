@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <div class="clockOuterBoader">
+    <div class="clockInnerBoader">
+      <div class="container">
+        
+        <h2 class="clockTitle">DIGITAL CLOCK</h2>
+        
+        <!-- DATE -->
+        <div class="dateMonthYear">
+          <span>DATE</span>
+          <span>MONTH</span>
+          <span>YEAR</span>
+          
+          <span class="value" id="date">00</span>
+          <span class="value" id="month">00</span>
+          <span class="value" id="year">0000</span>
+        </div>
+        
+        <!-- TIME -->
+        <div class="hourMinuteSecond">
+          <span>HOUR</span>
+          <span>MINUTE</span>
+          <span>SECOND</span>
+          
+          <span class="value" id="hour">00</span>
+          <span class="value" id="minute">00</span>
+          <span class="value" id="seconds">00</span>
+        </div>
+        
+        <!-- DAYS -->
+        <div class="day">
+          <div>
+            <div class="round">
+              <div class="redDot" id="sun"></div>
+            </div>
+            <p>SUN</p>
+          </div>
+          <div>
+            <div class="round">
+              <div class="redDot" id="mon"></div>
+            </div>
+            <p>MON</p>
+          </div>
+          <div>
+            <div class="round">
+              <div class="redDot" id="tue"></div>
+            </div>
+            <p>TUE</p>
+          </div>
+          <div>
+            <div class="round">
+              <div class="redDot" id="wed"></div>
+            </div>
+            <p>WED</p>
+          </div>
+          <div>
+            <div class="round">
+              <div class="redDot" id="thu"></div>
+            </div>
+            <p>THU</p>
+          </div>
+          <div>
+            <div class="round">
+              <div class="redDot" id="fri"></div>
+            </div>
+            <p>FRI</p>
+          </div>
+          <div>
+            <div class="round">
+              <div class="redDot" id="sat"></div>
+            </div>
+            <p>SAT</p>
+          </div>
+        </div>
+        
+        <!-- FOOTER -->
+        <div class="footorContainer">
+          
+          <div class="temperature">
+            <p>TEMP.</p>
+            <div class="tempContainer" id="temp">29</div>
+            <p>°C</p>
+          </div>
+          
+          <div class="noon">
+            <div>
+              <div class="round">
+                <div class="redDot" id="am"></div>
+              </div>
+              <p>AM</p>
+            </div>
+            
+            <div>
+              <div class="round">
+                <div class="redDot" id="pm"></div>
+              </div>
+              <p>PM</p>
+            </div>
+          </div>
+          
+        </div>
+        
+        <p class="footerText">REAL TIME DIGITAL CLOCK</p>
+        
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
